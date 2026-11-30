@@ -92,8 +92,8 @@ Go-live checklist: 10 dari 10 item selesai.
 | 9  | Konversi data master terverifikasi       | Selesai | `03-evidence/data-conversion-verification.log` |
 | 10 | Pelatihan admin dan anggota              | Selesai | `05-laporan/daftar-hadir-pelatihan.md`         |
 
-Catatan: tanda tangan item 1–3 lengkap; item 4–5 menunggu TTD dosen pembimbing
-dan tidak diklaim sudah ada.
+Catatan: 5 dari 5 tanda tangan terpasang pada daftar hadir pelatihan
+(`05-laporan/daftar-hadir-pelatihan.md`, 1 admin dan 4 anggota).
 
 Rollback: backup `digilib_v2` dibuat (13.486 byte), database uji dibuat dari
 backup, gangguan disimulasikan dengan mengubah `BK-002 stock` menjadi 99, lalu
