@@ -17,10 +17,10 @@ punya komentar tertulis dan bukti verifikasi. Aturan lengkap ada di
 
 | Anggota dinilai | Kontribusi | Ketepatan waktu | Kualitas hasil | Komunikasi | Rata-rata | Komentar tertulis | Bukti verifikasi |
 |---|---|---|---|---|---|---|---|
-| Kelvin Septio | -- | -- | -- | -- | -- | -- | -- |
-| M. Dafit Irwansyah | -- | -- | -- | -- | -- | -- | -- |
-| Ade Henry Febrian | -- | -- | -- | -- | -- | -- | -- |
-| M. Aovar Ahdan | -- | -- | -- | -- | -- | -- | -- |
+| Kelvin Septio | 5 | 3 | 5 | 3 | 4,0 | Penilaian Fathan: test plan dan rantai bukti P13 tersusun rapi; kontribusi dan kualitas 5, ketepatan dan komunikasi 3. | `01-test-plan/test-plan.md`, `03-evidence/rantai-bukti-p13.md` |
+| M. Dafit Irwansyah | 3 | 5 | 3 | 3 | 3,5 | Penilaian Fathan: 5 test INT dan writer bukti otomatis tersedia; INT-04 dan INT-05 lulus di v2. | `03-evidence/E-INT-02.json`, `03-evidence/P13-v2/E-INT-04.json`, `03-evidence/P13-v2/E-INT-05.json` |
+| Ade Henry Febrian | 5 | 3 | 3 | 3 | 3,5 | Penilaian Fathan: quality checklist ISO 25010 dan dashboard 10 indikator disusun; nilai lain sesuai penilaian Fathan. | `06-metrik/quality-checklist.md`, `06-metrik/dashboard-kpi.md` |
+| M. Aovar Ahdan | 3 | 3 | 3 | 5 | 3,5 | Penilaian Fathan: readiness report tersusun dan uji rollback berhasil; nilai komunikasi 5 sesuai penilaian Fathan. | `05-laporan/implementation-readiness-report.md`, `03-evidence/rollback-test.log` |
 
 Rata-rata = (Kontribusi + Ketepatan + Kualitas + Komunikasi) ÷ 4, dihitung
 setelah keempat nilai terisi. Status: **belum diisi**.
