@@ -14,3 +14,5 @@ Berisi laporan terintegrasi, evidence index, dan dokumen kesiapan implementasi. 
 | `laporan-akhir.docx` | versi Word editable dari laporan yang sama |
 | `evidence-index.md` | indeks seluruh bukti untuk P14 |
 | `evidence-index.docx` | versi Word editable dari indeks yang sama |
+| `laporan-akhir.pdf` | versi PDF dari laporan akhir untuk pengumpulan LMS |
+| `evidence-index.pdf` | versi PDF dari evidence index untuk pengumpulan LMS |

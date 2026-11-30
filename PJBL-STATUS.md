@@ -122,12 +122,14 @@ terhitung dua kali.
 
 Objek DIGILIB sudah disetujui dosen; pembagian peran dan format `Co-authored-by` sudah diputuskan, jadi tidak perlu diulang.
 
-Yang masih bisa dikerjakan agent: konversi laporan ke PDF. Push sudah selesai.
-Uji rollback dan verifikasi konversi data sudah selesai.
+Konversi laporan ke PDF sudah selesai: `05-laporan/laporan-akhir.pdf` (12 halaman)
+dan `evidence-index.pdf` (10 halaman), dibuat dari `.docx` final user memakai Word
+COM. `.md`, `.docx`, dan evidence index tidak diubah supaya rapian user tetap utuh.
+Push sudah selesai. Uji rollback dan verifikasi konversi data sudah selesai.
 
 ## Sesi berikutnya / administrasi akhir
 
-1. P14 — selesai; laporan akhir + evidence index sudah dibuat dan dirapikan dalam Word
+1. P14 — selesai; laporan akhir + evidence index tersedia dalam `.md`, `.docx`, dan `.pdf`
 2. P15 — selesai; skrip demo, presentasi, peer assessment, refleksi Gibbs
 3. Lampirkan TTD dosen pada readiness report dan persetujuan keputusan
 4. Video demo sudah direkam (`03-evidence/video-demo-p15.mp4`, 2:00,8);

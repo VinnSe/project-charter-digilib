@@ -80,4 +80,4 @@ P15 menghasilkan skrip demo, presentasi 15 menit, peer assessment (20 penilaian 
 peer review, dan daftar hadir sudah lengkap; TTD dosen di readiness dan persetujuan
 masih menyusul. Video demo sudah direkam di `03-evidence/video-demo-p15.mp4`
 (2:00,8, `v2-fixes`). Laporan akhir dan evidence index juga
-tersedia dalam `.docx` yang sudah dirapikan.
+tersedia dalam `.docx` yang sudah dirapikan dan dalam `.pdf` untuk pengumpulan LMS.
