@@ -1,0 +1,26 @@
+# Peer Assessment — Penilai: M. Dafit Irwansyah
+
+Isi 4 baris di bawah untuk rekan sekelompok. Skala 1–5. Setiap nilai wajib
+punya komentar tertulis dan bukti verifikasi. Aturan lengkap ada di
+`../peer-assessment.md`.
+
+## Rubrik ringkas
+
+| Kriteria | Skor 1 | Skor 3 | Skor 5 |
+|---|---|---|---|
+| Kontribusi | Hampir tidak mengambil bagian | Mengambil sebagian, perlu diingatkan | Mengambil bagian penuh dan membantu rekan |
+| Ketepatan waktu | Sering melewati titik kontrol | Sebagian tepat waktu | Seluruh artefak tepat sebelum titik kontrol |
+| Kualitas hasil | Hasil perlu dibuat ulang | Revisi minor masih perlu | Langsung dipakai dan ditelusur ke bukti |
+| Komunikasi | Kendala jarang disampaikan | Cukup responsif | Aktif menyampaikan kendala dan keputusan, terdokumentasi |
+
+## Lembar M. Dafit Irwansyah
+
+| Anggota dinilai | Kontribusi | Ketepatan waktu | Kualitas hasil | Komunikasi | Rata-rata | Komentar tertulis | Bukti verifikasi |
+|---|---|---|---|---|---|---|---|
+| Kelvin Septio | -- | -- | -- | -- | -- | -- | -- |
+| Fathan Al Mu'thi Arsyad | -- | -- | -- | -- | -- | -- | -- |
+| Ade Henry Febrian | -- | -- | -- | -- | -- | -- | -- |
+| M. Aovar Ahdan | -- | -- | -- | -- | -- | -- | -- |
+
+Rata-rata = (Kontribusi + Ketepatan + Kualitas + Komunikasi) ÷ 4, dihitung
+setelah keempat nilai terisi. Status: **belum diisi**.
