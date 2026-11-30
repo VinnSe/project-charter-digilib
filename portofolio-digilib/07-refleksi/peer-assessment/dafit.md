@@ -17,10 +17,10 @@ punya komentar tertulis dan bukti verifikasi. Aturan lengkap ada di
 
 | Anggota dinilai | Kontribusi | Ketepatan waktu | Kualitas hasil | Komunikasi | Rata-rata | Komentar tertulis | Bukti verifikasi |
 |---|---|---|---|---|---|---|---|
-| Kelvin Septio | -- | -- | -- | -- | -- | -- | -- |
-| Fathan Al Mu'thi Arsyad | -- | -- | -- | -- | -- | -- | -- |
-| Ade Henry Febrian | -- | -- | -- | -- | -- | -- | -- |
-| M. Aovar Ahdan | -- | -- | -- | -- | -- | -- | -- |
+| Kelvin Septio | 5 | 3 | 3 | 3 | 3,5 | Penilaian Dafit: Kelvin menyusun test plan dan rantai bukti P13; nilai ketepatan, kualitas, dan komunikasi 3. | `01-test-plan/test-plan.md`, `03-evidence/rantai-bukti-p13.md`, `05-laporan/presentasi-p15.pptx` |
+| Fathan Al Mu'thi Arsyad | 3 | 3 | 3 | 5 | 3,5 | Penilaian Dafit: SYS-01…05, AC-01…03, dan UAT tercatat; nilai komunikasi 5 sesuai penilaian Dafit. | `02-test-case/test-case.md`, `03-evidence/E-SYS-02.json`, `02-test-case/uat-form.md` |
+| Ade Henry Febrian | 3 | 5 | 3 | 3 | 3,5 | Penilaian Dafit: quality checklist ISO 25010 dan dashboard KPI tersedia sebelum P13; nilai lain sesuai penilaian Dafit. | `06-metrik/quality-checklist.md`, `06-metrik/dashboard-kpi.md` |
+| M. Aovar Ahdan | 3 | 5 | 3 | 3 | 3,5 | Penilaian Dafit: readiness report tersusun dan uji rollback berhasil; nilai lain sesuai penilaian Dafit. | `05-laporan/implementation-readiness-report.md`, `03-evidence/rollback-test.log` |
 
 Rata-rata = (Kontribusi + Ketepatan + Kualitas + Komunikasi) ÷ 4, dihitung
 setelah keempat nilai terisi. Status: **belum diisi**.
