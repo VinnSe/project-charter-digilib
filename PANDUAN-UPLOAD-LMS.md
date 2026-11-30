@@ -62,7 +62,7 @@ Get-FileHash "D:\digilib-pjbl\portofolio-digilib\05-laporan\laporan-akhir.pdf" -
 |---|---|---|
 | TTD dosen di `05-laporan/implementation-readiness-report.md` bagian 10 | Fatima Felawati, M.Kom | belum |
 | TTD dosen di `05-laporan/persetujuan-keputusan.md` | Fatima Felawati, M.Kom | belum |
-| Kesepakatan/tanda tangan tim di `07-refleksi/refleksi-gibbs.md` | Kelompok 4 | belum (catatan internal; PDF tidak menyebut eksplisit) |
+| Kesepakatan/tanda tangan tim di `07-refleksi/refleksi-gibbs.md` | Kelompok 4 | terisi 5 dari 5; TTD memakai path yang sama dengan form lain, 30 November 2026 |
 | Presentasi 15 menit + demo 4 menit + tanya jawab 5 menit | anggota kelompok | belum dilaksanakan |
 
 Cek instruksi LMS: kalau submission mewajibkan form yang sudah bertanda tangan, lengkapi dua TTD dosen dulu. Kalau tidak, file versi sekarang sudah bisa diunggah, lalu ganti setelah tanda tangan terpasang.

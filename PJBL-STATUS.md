@@ -174,8 +174,8 @@ Koreksi arti catatan tanda tangan pelatihan: `8df6669`.
   rata-rata diterima: Kelvin 3,75; Dafit 3,12; Fathan 3,12; Ade 3,38; Aovar 3,25.
 - `07-refleksi/refleksi-gibbs.md` — enam tahap Gibbs dari bukti P9–P14;
   Feelings diisi dari kata kunci anggota lalu dirangkai dengan kejadian nyata;
-  blok kesepakatan tim sudah disiapkan kosong untuk kelima anggota; tidak ada
-  tanda tangan yang diisi agent.
+  blok kesepakatan tim terisi 5 dari 5 memakai file TTD yang sudah ada dan
+  tanggal 30 November 2026 sesuai konfirmasi user; bukan rekaan agent.
 - `07-refleksi/skrip-demo.md` — 7 langkah, 4 menit, memakai `v2-fixes` port 8002;
   normal, negatif (admin 403), dan pemulihan (duplikasi ditolak).
 - `05-laporan/presentasi-p15.pptx` — 10 slide, alokasi 1+2+3+3+4+2 = 15 menit

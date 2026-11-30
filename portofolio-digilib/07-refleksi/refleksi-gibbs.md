@@ -1,11 +1,11 @@
 # Refleksi Tim — Siklus Gibbs (P15)
 
-Status: **substansi lengkap**. Bagian Description, Evaluation, Analysis,
-Conclusion, Action plan, dan Feelings sudah ada. Feelings ditulis dari kata
-kunci yang disebutkan anggota, lalu dirangkai agent dengan kejadian nyata dari
-bukti. Blok kesepakatan tim sudah disiapkan kosong; belum ada anggota yang
-mengisinya. PDF tidak mewajibkan tanda tangan di refleksi, jadi ini catatan
-internal kelompok.
+Status: **final untuk kesepakatan tim**. Bagian Description, Evaluation,
+Analysis, Conclusion, Action plan, dan Feelings sudah ada. Feelings ditulis dari
+kata kunci yang disebutkan anggota, lalu dirangkai agent dengan kejadian nyata
+dari bukti. Blok kesepakatan tim terisi 5 dari 5 memakai file TTD yang sudah ada
+dan tanggal 30 November 2026 sesuai konfirmasi user. PDF tidak mewajibkan TTD di
+refleksi, jadi ini catatan internal kelompok.
 
 ## 1. Description — apa yang terjadi
 
@@ -87,34 +87,35 @@ Angka R-1 sampai R-6 mengikuti `06-metrik/analisis-penyebab-dan-rekomendasi.md`.
 Status di bawah memakai bukti terbaru P13/P14; snapshot P12 yang menyebut R-4 dan
 R-5 "terbuka" dipertahankan sebagai catatan historis, bukan dihapus.
 
-| ID | Tindakan | Pemilik | Target terukur | Bukti selesai | Status terbaru |
-|---|---|---|---|---|---|
-| R-1 | Terapkan pembatasan role dan uji akses tiap rilis | Dafit + Fathan | 0 pelanggaran akses di v2 | `P13-v2/E-SYS-02.json`, `E-SYS-03.json`, `E-AC-03.json` | Selesai |
-| R-2 | Validasi stok sebelum `addCart` | Dafit | INT-04 lulus di v2 | `P13-v2/E-INT-04.json` | Selesai |
-| R-3 | Set status peminjaman dan hapus session saat selesai | Dafit | INT-05 lulus di v2 | `P13-v2/E-INT-05.json` | Selesai |
-| R-4 | Uji rollback sebelum rilis terbatas | Aovar | restore berhasil, ada log | `03-evidence/rollback-test.log` | Selesai (snapshot P12 masih terbuka) |
-| R-5 | Isi UAT dan laksanakan pelatihan | Kelvin | minimal 4 dari 5 penguji + daftar hadir | `02-test-case/uat-form.md`, `05-laporan/daftar-hadir-pelatihan.md` | UAT 5/5 dan daftar hadir 5/5; TTD dosen menyusul |
-| R-6 | Tambahkan pengukuran p95 pada tiap rilis | Ade | p95 terekam di dashboard | `03-evidence/E-P12-PERF.json` | Selesai untuk lingkungan lokal; data produksi belum ada |
+| ID  | Tindakan                                             | Pemilik        | Target terukur                          | Bukti selesai                                                      | Status terbaru                                          |
+|-----|------------------------------------------------------|----------------|-----------------------------------------|--------------------------------------------------------------------|---------------------------------------------------------|
+| R-1 | Terapkan pembatasan role dan uji akses tiap rilis    | Dafit + Fathan | 0 pelanggaran akses di v2               | `P13-v2/E-SYS-02.json`, `E-SYS-03.json`, `E-AC-03.json`            | Selesai                                                 |
+| R-2 | Validasi stok sebelum `addCart`                      | Dafit          | INT-04 lulus di v2                      | `P13-v2/E-INT-04.json`                                             | Selesai                                                 |
+| R-3 | Set status peminjaman dan hapus session saat selesai | Dafit          | INT-05 lulus di v2                      | `P13-v2/E-INT-05.json`                                             | Selesai                                                 |
+| R-4 | Uji rollback sebelum rilis terbatas                  | Aovar          | restore berhasil, ada log               | `03-evidence/rollback-test.log`                                    | Selesai (snapshot P12 masih terbuka)                    |
+| R-5 | Isi UAT dan laksanakan pelatihan                     | Kelvin         | minimal 4 dari 5 penguji + daftar hadir | `02-test-case/uat-form.md`, `05-laporan/daftar-hadir-pelatihan.md` | UAT 5/5 dan daftar hadir 5/5; TTD dosen menyusul        |
+| R-6 | Tambahkan pengukuran p95 pada tiap rilis             | Ade            | p95 terekam di dashboard                | `03-evidence/E-P12-PERF.json`                                      | Selesai untuk lingkungan lokal; data produksi belum ada |
 
 ## Kesepakatan tim
 
-| Anggota | Pernyataan setuju | Tanda tangan | Tanggal |
-|---|---|---|---|
-| Kelvin Septio |  |  |  |
-| M. Dafit Irwansyah |  |  |  |
-| Fathan Al Mu'thi Arsyad |  |  |  |
-| Ade Henry Febrian |  |  |  |
-| M. Aovar Ahdan |  |  |  |
+| Anggota                 | Pernyataan setuju | Tanda tangan                                    | Tanggal          |
+|-------------------------|-------------------|-------------------------------------------------|------------------|
+| Kelvin Septio           | Setuju            | `03-evidence/tanda-tangan-uat-kelvin.jpeg`      | 30 November 2026 |
+| M. Dafit Irwansyah      | Setuju            | `03-evidence/tanda-tangan-dafit.jpeg`           | 30 November 2026 |
+| Fathan Al Mu'thi Arsyad | Setuju            | `03-evidence/tanda-tangan-fathan.jpeg`          | 30 November 2026 |
+| Ade Henry Febrian       | Setuju            | `03-evidence/tanda-tangan-ade.jpeg`             | 30 November 2026 |
+| M. Aovar Ahdan          | Setuju            | `03-evidence/tanda-tangan-ahdan.jpeg`           | 30 November 2026 |
 
-Kolom di atas sengaja dikosongkan. Nama di kolom pertama hanya identifikasi
-anggota, bukan tanda tangan. Isi kolom "Pernyataan setuju", "Tanda tangan", dan
-"Tanggal" setelah kelima anggota benar-benar menyetujui isi refleksi ini, lalu
-ubah status di bagian awal menjadi final sebelum unggah LMS.
+Kesepakatan diisi dari konfirmasi user bahwa kelima anggota menyetujui isi
+refleksi. Kolom "Tanda tangan" memakai path file TTD yang sudah ada dan dipakai
+juga pada form lain — bukan salinan atau nama file baru — supaya jejak buktinya
+tetap satu. Tanggal 30 November 2026 berasal dari konfirmasi user, bukan rekaan
+agent. PDF tidak mewajibkan TTD di refleksi; ini catatan internal kelompok.
 
 ## Penutup
 
-Refleksi ini berbasis bukti eksekusi nyata. Bagian yang masih belum ada —
-kesepakatan tim dan TTD dosen — sengaja dibiarkan kosong sampai diisi orang
-yang bertanggung jawab. Video demo sudah direkam dan tidak termasuk bagian
-yang ditunda. Setelah blok kesepakatan tim terisi, ubah status di atas menjadi
-final sebelum unggah LMS.
+Refleksi ini berbasis bukti eksekusi nyata. Kesepakatan kelima anggota sudah
+terisi di bagian "Kesepakatan tim". Yang masih belum ada hanya TTD dosen pada
+dua form go-live. Video demo sudah direkam dan tidak termasuk bagian yang
+ditunda. Tidak ada lagi tindak lanjut internal untuk refleksi ini sebelum
+unggah LMS.
