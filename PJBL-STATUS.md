@@ -162,8 +162,7 @@ Koreksi arti catatan tanda tangan pelatihan: `8df6669`.
   `dafit.md`, `fathan.md`, `ade.md`, `aovar.md`), masing-masing 4 baris untuk
   rekan. Total 20 penilaian, tidak ada self-rating. Skor yang dipakai hanya
   1, 3, atau 5. Nilai, komentar, dan verifikasi sengaja kosong supaya diisi
-  anggota sendiri. Baris pertama Kelvin → Dafit sudah diisi dari diktean Kelvin
-  (5, 3, 5, 3; rata-rata 4,0); tiga baris lainnya masih kosong.
+  anggota sendiri.
 - `07-refleksi/refleksi-gibbs.md` — enam tahap Gibbs dari bukti P9–P14; bagian
   Feelings dan tanda tangan diisi anggota.
 - `07-refleksi/skrip-demo.md` — 7 langkah, 4 menit, memakai `v2-fixes` port 8002;
