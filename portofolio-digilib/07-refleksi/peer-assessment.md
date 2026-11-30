@@ -20,7 +20,7 @@ cukup mengisi 4 baris untuk rekan-rekannya — total 20 penilaian.
 
 ## Aturan pengisian
 
-1. Skala Likert 1–5: 1 = sangat kurang, 3 = cukup, 5 = sangat baik.
+1. Skala 1–5, tetapi yang dipakai hanya 1, 3, atau 5: 1 = sangat kurang, 3 = cukup, 5 = sangat baik.
 2. Empat kriteria dinilai terpisah (rubrik analitik), bukan satu nilai global.
 3. Tidak menilai diri sendiri.
 4. Setiap baris wajib punya komentar tertulis minimal satu kalimat yang menyebut

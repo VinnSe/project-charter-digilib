@@ -1,6 +1,6 @@
 # Peer Assessment — Penilai: M. Dafit Irwansyah
 
-Isi 4 baris di bawah untuk rekan sekelompok. Skala 1–5. Setiap nilai wajib
+Isi 4 baris di bawah untuk rekan sekelompok. Skor yang dipakai hanya 1, 3, atau 5 (1 = kurang, 3 = cukup, 5 = baik). Setiap nilai wajib
 punya komentar tertulis dan bukti verifikasi. Aturan lengkap ada di
 `../peer-assessment.md`.
 
