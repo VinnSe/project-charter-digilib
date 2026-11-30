@@ -137,6 +137,11 @@ Push sudah selesai. Uji rollback dan verifikasi konversi data sudah selesai.
    unggah video + portofolio + refleksi ke LMS. Checklist file, hash, dan langkah
    submit ada di `PANDUAN-UPLOAD-LMS.md` (root repository).
 
+Kesepakatan terbaru dari dosen (disampaikan user 30 November 2026): TTD dosen
+dan unggah LMS dilakukan **saat masuk kelas**, bukan sebelum presentasi. Jadi
+yang tersedia untuk dikerjakan sekarang hanya penyampaian presentasi 15 menit,
+demo 4 menit, dan tanya jawab 5 menit oleh kelompok.
+
 Lima item sebelum P14 sudah beres: UAT 5/5, daftar hadir 5/5, peer review 5/5,
 TTD Kelvin di readiness, dan TTD Kelvin di persetujuan. Yang tersisa hanya TTD
 dosen pada dua form terakhir.
