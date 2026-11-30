@@ -12,11 +12,11 @@ cukup mengisi 4 baris untuk rekan-rekannya — total 20 penilaian.
 
 | Penilai | File | Sudah mengisi 4 baris? |
 |---|---|---|
-| Kelvin Septio | `peer-assessment/kelvin.md` | -- |
-| M. Dafit Irwansyah | `peer-assessment/dafit.md` | -- |
-| Fathan Al Mu'thi Arsyad | `peer-assessment/fathan.md` | -- |
-| Ade Henry Febrian | `peer-assessment/ade.md` | -- |
-| M. Aovar Ahdan | `peer-assessment/aovar.md` | -- |
+| Kelvin Septio | `peer-assessment/kelvin.md` | Ya |
+| M. Dafit Irwansyah | `peer-assessment/dafit.md` | Ya |
+| Fathan Al Mu'thi Arsyad | `peer-assessment/fathan.md` | Ya |
+| Ade Henry Febrian | `peer-assessment/ade.md` | Ya |
+| M. Aovar Ahdan | `peer-assessment/aovar.md` | Ya |
 
 ## Aturan pengisian
 
@@ -41,7 +41,7 @@ cukup mengisi 4 baris untuk rekan-rekannya — total 20 penilaian.
 
 ## Status
 
-Menunggu kelima anggota mengisi lembar masing-masing. Tidak ada nilai, komentar,
-atau tanda tangan yang diisi atas nama anggota. Setelah terisi, semua `--` harus
-hilang dan kolom "Sudah mengisi" berubah menjadi Ya. Rekap rata-rata dihitung
-setelah kelima lembar selesai.
+Lima lembar sudah terisi oleh penilai masing-masing. Tidak ada nilai, komentar,
+atau tanda tangan yang diisi agent atas nama anggota; agent hanya mengetik diktean,
+menulis draf komentar, mencantumkan bukti, dan menghitung rata-rata. Rekap ada di
+`peer-assessment/rekap-nilai.md`.
