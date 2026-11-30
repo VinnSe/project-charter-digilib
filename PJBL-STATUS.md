@@ -9,9 +9,9 @@ Diperbarui: 30 Nov 2026.
 - 5 modul: autentikasi/role, katalog buku & kategori, peminjaman, keranjang, laporan
 - Objek sudah disetujui dosen
 - Tag: `v1-baseline` = `6e30775`, `v2-fixes` = `7819145` (sudah di-push)
-- HEAD kerja saat status ini ditulis: `c0462d3` (commit bookkeeping status ini
+- HEAD sebelum commit bookkeeping ini: `1c8e7e2` (commit bookkeeping status ini
   menyusul; untuk HEAD terkini jalankan `git rev-parse --short HEAD`). Remote `main`
-  sinkron setelah status ini di-push; tag sudah di-push
+  dan tag sudah sinkron pada saat penulisan; verifikasi dengan `git ls-remote origin HEAD`
 - Worktree regression: `D:/digilib-pjbl-v1` (`6e30775`) dan `D:/digilib-pjbl-v2` (`7819145`)
 
 ## Keputusan kelompok
@@ -114,7 +114,7 @@ Kalau semua ditunda sampai setelah P15, P11/P12/P14 harus direvisi agar statusny
 | Item | Penanggung | Waktu |
 |---|---|---|
 | Menyampaikan presentasi 15 menit, demo 4 menit, dan tanya jawab 5 menit | anggota kelompok | saat P15 |
-| Izin push commit ke GitHub — **SELESAI** | user | remote `main` = `62aaea2` |
+| Izin push commit ke GitHub — **SELESAI** | user | remote `main` sinkron dengan HEAD kerja; verifikasi `git ls-remote origin HEAD` |
 
 Dua item yang sebelumnya dicatat di sini — tanda tangan readiness report dan
 persetujuan keputusan — sudah masuk ke dalam lima item di atas supaya tidak
