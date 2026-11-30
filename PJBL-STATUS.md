@@ -150,7 +150,7 @@ lampiran. Angka diambil dari bukti yang terindeks, bukan dari ingatan.
 
 ## P15 — selesai sebagai artefak
 
-Commit: `d46b0d9`.
+Commit P15: `d46b0d9`. Penggantian Word final dari Downloads: `655d9dd`.
 
 - `07-refleksi/peer-assessment.md` — rubrik 4 kriteria, skala 1–5, 20 baris
   (5 penilai × 4 rekan). Nilai, komentar, dan verifikasi sengaja kosong.
