@@ -166,8 +166,9 @@ Koreksi arti catatan tanda tangan pelatihan: `8df6669`.
   lengkap 4 dari 4 dan indeks bertanda Ya untuk 5 penilai.
 - `07-refleksi/peer-assessment/rekap-nilai.md` — matriks 20 penilaian dengan
   rata-rata diterima: Kelvin 3,75; Dafit 3,12; Fathan 3,12; Ade 3,38; Aovar 3,25.
-- `07-refleksi/refleksi-gibbs.md` — enam tahap Gibbs dari bukti P9–P14; bagian
-  Feelings dan tanda tangan diisi anggota.
+- `07-refleksi/refleksi-gibbs.md` — enam tahap Gibbs dari bukti P9–P14;
+  Feelings diisi dari kata kunci anggota lalu dirangkai dengan kejadian nyata;
+  tanda tangan/kesepakatan tim masih menunggu dan tidak diisi agent.
 - `07-refleksi/skrip-demo.md` — 7 langkah, 4 menit, memakai `v2-fixes` port 8002;
   normal, negatif (admin 403), dan pemulihan (duplikasi ditolak).
 - `05-laporan/presentasi-p15.pptx` — 10 slide, alokasi 1+2+3+3+4+2 = 15 menit

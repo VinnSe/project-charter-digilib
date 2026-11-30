@@ -1,34 +1,37 @@
 # Refleksi Tim — Siklus Gibbs (P15)
 
-Status: **draft substansi tim**. Bagian Description, Evaluation, Analysis,
-Conclusion, dan Action Plan disusun dari bukti P9–P14. Bagian Feelings dan
-tanda tangan harus diisi anggota; agent tidak menulis perasaan atas nama mereka.
+Status: **substansi lengkap**. Bagian Description, Evaluation, Analysis,
+Conclusion, Action plan, dan Feelings sudah ada. Feelings ditulis dari kata
+kunci yang disebutkan anggota, lalu dirangkai agent dengan kejadian nyata dari
+bukti. Tanda tangan/kesepakatan tim masih menunggu dan tidak diisi agent.
 
 ## 1. Description — apa yang terjadi
 
-Kelompok 4 melakukan pengujian DIGILIB pada tiga level (integration, system,
-acceptance) dengan 13 test dan 27 assertion per build. Eksekusi di `v1-baseline`
-(`6e30775`) menghasilkan 8 dari 13 lulus (61,5%) dan 5 kegagalan yang
-dikelompokkan menjadi tiga defect Major. Setelah perbaikan, suite yang sama di
-`v2-fixes` (`7819145`) menghasilkan 13 dari 13 lulus (100,0%). Regression
-dijalankan di dua worktree dengan database dan port terpisah. Keputusan akhir:
+Kelompok 4 melakukan pengujian DIGILIB pada tiga level (integration, system, acceptance) 
+dengan 13 test dan 27 assertion per build. Eksekusi di `v1-baseline` (`6e30775`) 
+menghasilkan 8 dari 13 lulus (61,5%) dan 5 kegagalan yang dikelompokkan menjadi tiga defect Major. 
+Setelah perbaikan, suite yang sama di `v2-fixes` (`7819145`) menghasilkan 13 dari 13 lulus (100,0%). 
+Regression dijalankan di dua worktree dengan database dan port terpisah. 
+Keputusan akhir:
 No-Go untuk rilis penuh, Conditional Go untuk pilot dan mini paralel.
 
-Bukti: `03-evidence/E-P9-PHPUnit.log`, `03-evidence/P13-v1/E-P13-v1-PHPUnit.log`,
-`03-evidence/P13-v2/E-P13-v2-PHPUnit.log`, `05-laporan/laporan-akhir.md`.
+Bukti: `03-evidence/E-P9-PHPUnit.log`, 
+       `03-evidence/P13-v1/E-P13-v1-PHPUnit.log`,
+       `03-evidence/P13-v2/E-P13-v2-PHPUnit.log`,
+       `05-laporan/laporan-akhir.md`.
 
 ## 2. Feelings — apa yang dirasakan anggota
 
-Isi sendiri. Contoh kalimat pembuka: "Saya merasa cemas ketika regression
-menemukan lima kegagalan, lalu lega setelah ketiganya tertutup di v2."
+Kalimat di bawah dirangkai dari kata kunci yang disebutkan masing-masing
+anggota, lalu dipasangkan dengan kejadian yang tercatat di bukti.
 
 | Anggota | Catatan perasaan | Kejadian yang memicu |
 |---|---|---|
-| Kelvin Septio | -- | -- |
-| M. Dafit Irwansyah | -- | -- |
-| Fathan Al Mu'thi Arsyad | -- | -- |
-| Ade Henry Febrian | -- | -- |
-| M. Aovar Ahdan | -- | -- |
+| Kelvin Septio | Saya merasa cemas dan bingung saat regression v1 masih gagal 5 dari 13 test, lalu kesal karena akar masalahnya ternyata kriteria hak akses yang tidak masuk sejak awal. | 5 kegagalan di `03-evidence/P13-v1/E-P13-v1-PHPUnit.log`; 5 Whys di `06-metrik/analisis-penyebab-dan-rekomendasi.md` |
+| M. Dafit Irwansyah | Saya merasa bingung dan hilang arah ketika skema v1 dan v2 berbeda, lalu cemas karena INT-04 dan INT-05 masih gagal di v1. | `05-laporan/regression-test-report.md` (migrasi role, hapus price, tambah user_id); `03-evidence/E-INT-04.json`, `03-evidence/E-INT-05.json` |
+| Fathan Al Mu'thi Arsyad | Saya merasa tenang karena UAT akhirnya diterima 5 dari 5 dan semua bukti bisa ditelusur sampai ke ID. | `02-test-case/uat-form.md`; `05-laporan/evidence-index.md` |
+| Ade Henry Febrian | Saya merasa tenang setelah dashboard KPI selesai, bangga karena tiga defect tertutup di v2, dan lega karena angka defect density berhasil dikoreksi. | `06-metrik/dashboard-kpi.md`; `04-defect-log/defect-log.md`; `05-laporan/regression-test-report.md` |
+| M. Aovar Ahdan | Saya merasa bingung dan cemas saat menyiapkan readiness report dan rollback, karena TTD dosen belum terpasang dan availability belum terukur. | `05-laporan/implementation-readiness-report.md`; `06-metrik/dashboard-kpi.md` |
 
 ## 3. Evaluation — apa yang berjalan baik dan kurang
 
@@ -91,7 +94,7 @@ R-5 "terbuka" dipertahankan sebagai catatan historis, bukan dihapus.
 
 ## Penutup
 
-Refleksi ini berbasis bukti eksekusi nyata. Bagian yang belum ada — perasaan
-anggota, TTD dosen, dan video demo — sengaja dibiarkan kosong sampai diisi orang
-yang bertanggung jawab. Setelah diisi, ubah status di atas menjadi final sebelum
-unggah LMS.
+Refleksi ini berbasis bukti eksekusi nyata. Bagian yang belum ada — tanda
+tangan/kesepakatan tim, TTD dosen, dan video demo — sengaja dibiarkan kosong
+sampai diisi orang yang bertanggung jawab. Setelah tanda tangan tim terpasang,
+ubah status di atas menjadi final sebelum unggah LMS.
