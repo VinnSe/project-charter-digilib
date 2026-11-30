@@ -138,10 +138,13 @@ dosen pada dua form terakhir.
 
 P14 — **SELESAI**. Laporan akhir terintegrasi ada di
 `05-laporan/laporan-akhir.md` dan evidence index di
-`05-laporan/evidence-index.md` (82 entri). Keduanya punya sibling `.docx` yang
-sudah dirapikan user: tabel dibersihkan, daftar isi ditambahkan, status RAG
-memakai warna, dan catatan tanda tangan diperbaiki agar tidak mengklaim 5 dari 5.
-Isi 7 bagian sesuai PDF: ringkasan eksekutif, test summary, implementation,
+`05-laporan/evidence-index.md` (82 entri). Sibling `.docx` keduanya adalah file
+final dari user, disalin persis dari folder Downloads (hash SHA-256 cocok):
+tabel dibersihkan, daftar isi ditambahkan, status RAG memakai warna. Sesuai
+permintaan user, versi Word dibiarkan apa adanya — tidak memuat blok judul/mata
+kuliah dan masih bertuliskan "Catatan: 5 dari 5 tanda tangan terpasang".
+`.md` tetap memakai catatan yang benar: item 1–3 lengkap, item 4–5 menunggu TTD
+dosen. Isi 7 bagian sesuai PDF: ringkasan eksekutif, test summary, implementation,
 quality evaluation, rekomendasi, lessons learned (Start–Stop–Continue), dan
 lampiran. Angka diambil dari bukti yang terindeks, bukan dari ingatan.
 
