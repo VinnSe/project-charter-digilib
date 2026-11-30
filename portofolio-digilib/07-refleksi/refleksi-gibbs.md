@@ -3,7 +3,9 @@
 Status: **substansi lengkap**. Bagian Description, Evaluation, Analysis,
 Conclusion, Action plan, dan Feelings sudah ada. Feelings ditulis dari kata
 kunci yang disebutkan anggota, lalu dirangkai agent dengan kejadian nyata dari
-bukti. Tanda tangan/kesepakatan tim masih menunggu dan tidak diisi agent.
+bukti. Blok kesepakatan tim sudah disiapkan kosong; belum ada anggota yang
+mengisinya. PDF tidak mewajibkan tanda tangan di refleksi, jadi ini catatan
+internal kelompok.
 
 ## 1. Description — apa yang terjadi
 
@@ -25,13 +27,13 @@ Bukti: `03-evidence/E-P9-PHPUnit.log`,
 Kalimat di bawah dirangkai dari kata kunci yang disebutkan masing-masing
 anggota, lalu dipasangkan dengan kejadian yang tercatat di bukti.
 
-| Anggota | Catatan perasaan | Kejadian yang memicu |
-|---|---|---|
-| Kelvin Septio | Saya merasa cemas dan bingung saat regression v1 masih gagal 5 dari 13 test, lalu kesal karena akar masalahnya ternyata kriteria hak akses yang tidak masuk sejak awal. | 5 kegagalan di `03-evidence/P13-v1/E-P13-v1-PHPUnit.log`; 5 Whys di `06-metrik/analisis-penyebab-dan-rekomendasi.md` |
-| M. Dafit Irwansyah | Saya merasa bingung dan hilang arah ketika skema v1 dan v2 berbeda, lalu cemas karena INT-04 dan INT-05 masih gagal di v1. | `05-laporan/regression-test-report.md` (migrasi role, hapus price, tambah user_id); `03-evidence/E-INT-04.json`, `03-evidence/E-INT-05.json` |
-| Fathan Al Mu'thi Arsyad | Saya merasa tenang karena UAT akhirnya diterima 5 dari 5 dan semua bukti bisa ditelusur sampai ke ID. | `02-test-case/uat-form.md`; `05-laporan/evidence-index.md` |
-| Ade Henry Febrian | Saya merasa tenang setelah dashboard KPI selesai, bangga karena tiga defect tertutup di v2, dan lega karena angka defect density berhasil dikoreksi. | `06-metrik/dashboard-kpi.md`; `04-defect-log/defect-log.md`; `05-laporan/regression-test-report.md` |
-| M. Aovar Ahdan | Saya merasa bingung dan cemas saat menyiapkan readiness report dan rollback, karena TTD dosen belum terpasang dan availability belum terukur. | `05-laporan/implementation-readiness-report.md`; `06-metrik/dashboard-kpi.md` |
+| Anggota                 | Catatan perasaan                                                                                                                                                        | Kejadian yang memicu                                                                                                                         |
+|-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| Kelvin Septio           | Saya merasa cemas dan bingung saat regression v1 masih gagal 5 dari 13 test, lalu kesal karena akar masalahnya ternyata kriteria hak akses yang tidak masuk sejak awal. | 5 kegagalan di `03-evidence/P13-v1/E-P13-v1-PHPUnit.log`; 5 Whys di `06-metrik/analisis-penyebab-dan-rekomendasi.md`                         |
+| M. Dafit Irwansyah      | Saya merasa bingung dan hilang arah ketika skema v1 dan v2 berbeda, lalu cemas karena INT-04 dan INT-05 masih gagal di v1.                                              | `05-laporan/regression-test-report.md` (migrasi role, hapus price, tambah user_id); `03-evidence/E-INT-04.json`, `03-evidence/E-INT-05.json` |
+| Fathan Al Mu'thi Arsyad | Saya merasa tenang karena UAT akhirnya diterima 5 dari 5 dan semua bukti bisa ditelusur sampai ke ID.                                                                   | `02-test-case/uat-form.md`; `05-laporan/evidence-index.md`                                                                                   |
+| Ade Henry Febrian       | Saya merasa tenang setelah dashboard KPI selesai, bangga karena tiga defect tertutup di v2, dan lega karena angka defect density berhasil dikoreksi.                    | `06-metrik/dashboard-kpi.md`; `04-defect-log/defect-log.md`; `05-laporan/regression-test-report.md`                                          |
+| M. Aovar Ahdan          | Saya merasa bingung dan cemas saat menyiapkan readiness report dan rollback, karena TTD dosen belum terpasang dan availability belum terukur.                           | `05-laporan/implementation-readiness-report.md`; `06-metrik/dashboard-kpi.md`                                                                |
 
 ## 3. Evaluation — apa yang berjalan baik dan kurang
 
@@ -94,10 +96,25 @@ R-5 "terbuka" dipertahankan sebagai catatan historis, bukan dihapus.
 | R-5 | Isi UAT dan laksanakan pelatihan | Kelvin | minimal 4 dari 5 penguji + daftar hadir | `02-test-case/uat-form.md`, `05-laporan/daftar-hadir-pelatihan.md` | UAT 5/5 dan daftar hadir 5/5; TTD dosen menyusul |
 | R-6 | Tambahkan pengukuran p95 pada tiap rilis | Ade | p95 terekam di dashboard | `03-evidence/E-P12-PERF.json` | Selesai untuk lingkungan lokal; data produksi belum ada |
 
+## Kesepakatan tim
+
+| Anggota | Pernyataan setuju | Tanda tangan | Tanggal |
+|---|---|---|---|
+| Kelvin Septio |  |  |  |
+| M. Dafit Irwansyah |  |  |  |
+| Fathan Al Mu'thi Arsyad |  |  |  |
+| Ade Henry Febrian |  |  |  |
+| M. Aovar Ahdan |  |  |  |
+
+Kolom di atas sengaja dikosongkan. Nama di kolom pertama hanya identifikasi
+anggota, bukan tanda tangan. Isi kolom "Pernyataan setuju", "Tanda tangan", dan
+"Tanggal" setelah kelima anggota benar-benar menyetujui isi refleksi ini, lalu
+ubah status di bagian awal menjadi final sebelum unggah LMS.
+
 ## Penutup
 
 Refleksi ini berbasis bukti eksekusi nyata. Bagian yang masih belum ada —
-tanda tangan/kesepakatan tim dan TTD dosen — sengaja dibiarkan kosong sampai
-diisi orang yang bertanggung jawab. Video demo sudah direkam dan tidak termasuk
-bagian yang ditunda. Setelah tanda tangan tim terpasang, ubah status di atas
-menjadi final sebelum unggah LMS.
+kesepakatan tim dan TTD dosen — sengaja dibiarkan kosong sampai diisi orang
+yang bertanggung jawab. Video demo sudah direkam dan tidak termasuk bagian
+yang ditunda. Setelah blok kesepakatan tim terisi, ubah status di atas menjadi
+final sebelum unggah LMS.
