@@ -162,9 +162,9 @@ Koreksi arti catatan tanda tangan pelatihan: `8df6669`.
   `dafit.md`, `fathan.md`, `ade.md`, `aovar.md`), masing-masing 4 baris untuk
   rekan. Total 20 penilaian, tidak ada self-rating. Skor yang dipakai hanya
   1, 3, atau 5. Nilai, komentar, dan verifikasi diisi sendiri oleh penilai.
-  Lembar Kelvin, Dafit, dan Fathan sudah lengkap 4 dari 4. Rata-rata Kelvin:
-  2,5; 2,5; 3,0; 2,5 — Dafit: 3,5; 3,5; 3,5; 3,5 — Fathan: 4,0; 3,5;
-  3,5; 3,5. Lembar Ade dan Aovar masih kosong.
+  Lembar Kelvin, Dafit, Fathan, dan Ade sudah lengkap 4 dari 4. Rata-rata
+  Kelvin: 2,5; 2,5; 3,0; 2,5 — Dafit: 3,5; 3,5; 3,5; 3,5 — Fathan: 4,0;
+  3,5; 3,5; 3,5 — Ade: 3,5; 3,0; 3,0; 3,5. Lembar Aovar masih kosong.
 - `07-refleksi/refleksi-gibbs.md` — enam tahap Gibbs dari bukti P9–P14; bagian
   Feelings dan tanda tangan diisi anggota.
 - `07-refleksi/skrip-demo.md` — 7 langkah, 4 menit, memakai `v2-fixes` port 8002;
