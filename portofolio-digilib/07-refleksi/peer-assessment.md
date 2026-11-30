@@ -1,9 +1,9 @@
 # Peer Assessment — P15 DIGILIB
 
 Tujuan: menilai kontribusi tiap anggota secara adil sebagai pengali nilai individu
-(PDF bagian 8, baris "Kerja sama tim"; slide 14 dan 21). Penilaian ini **belum diisi**
-oleh agent. Nilai, komentar, dan verifikasi wajib ditulis sendiri oleh masing-masing
-penilai.
+(PDF bagian 8, baris "Kerja sama tim"; slide 14 dan 21). Penilaian sudah diisi
+dari diktean kelima penilai dan diketik oleh agent; nilai, komentar, dan bukti
+berasal dari penilai yang bersangkutan.
 
 Format sudah dipecah menjadi lima lembar, satu lembar per penilai. Tiap penilai
 cukup mengisi 4 baris untuk rekan-rekannya — total 20 penilaian.

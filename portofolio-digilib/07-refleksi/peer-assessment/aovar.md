@@ -23,4 +23,4 @@ punya komentar tertulis dan bukti verifikasi. Aturan lengkap ada di
 | Ade Henry Febrian | 5 | 3 | 5 | 1 | 3,5 | Penilaian Aovar: quality checklist ISO 25010 dan dashboard KPI tersedia; nilai komunikasi 1 sesuai penilaian Aovar. | `06-metrik/quality-checklist.md`, `06-metrik/dashboard-kpi.md` |
 
 Rata-rata = (Kontribusi + Ketepatan + Kualitas + Komunikasi) ÷ 4, dihitung
-setelah keempat nilai terisi. Status: **belum diisi**.
+dari keempat nilai di atas. Status: **lengkap 4 dari 4 penilaian**.

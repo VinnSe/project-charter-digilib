@@ -23,4 +23,4 @@ punya komentar tertulis dan bukti verifikasi. Aturan lengkap ada di
 | M. Aovar Ahdan | 3 | 3 | 3 | 5 | 3,5 | Penilaian Ade: readiness report tersusun dan uji rollback berhasil; nilai komunikasi 5 sesuai penilaian Ade. | `05-laporan/implementation-readiness-report.md`, `03-evidence/rollback-test.log` |
 
 Rata-rata = (Kontribusi + Ketepatan + Kualitas + Komunikasi) ÷ 4, dihitung
-setelah keempat nilai terisi. Status: **belum diisi**.
+dari keempat nilai di atas. Status: **lengkap 4 dari 4 penilaian**.

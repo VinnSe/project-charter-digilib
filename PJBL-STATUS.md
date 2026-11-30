@@ -1,6 +1,6 @@
 # STATUS PJBL MK35 — DIGILIB
 
-Diperbarui: 28 Nov 2026.
+Diperbarui: 30 Nov 2026.
 
 ## Posisi
 
@@ -9,7 +9,7 @@ Diperbarui: 28 Nov 2026.
 - 5 modul: autentikasi/role, katalog buku & kategori, peminjaman, keranjang, laporan
 - Objek sudah disetujui dosen
 - Tag: `v1-baseline` = `6e30775`, `v2-fixes` = `7819145` (sudah di-push)
-- HEAD kerja: `39b82ce`; remote `main` sudah sinkron; tag sudah di-push
+- HEAD kerja: `62aaea2`; remote `main` sinkron di `62aaea2`; tag sudah di-push
 - Worktree regression: `D:/digilib-pjbl-v1` (`6e30775`) dan `D:/digilib-pjbl-v2` (`7819145`)
 
 ## Keputusan kelompok
@@ -112,7 +112,7 @@ Kalau semua ditunda sampai setelah P15, P11/P12/P14 harus direvisi agar statusny
 | Item | Penanggung | Waktu |
 |---|---|---|
 | Menyampaikan presentasi 15 menit, demo 4 menit, dan tanya jawab 5 menit | anggota kelompok | saat P15 |
-| Izin push commit ke GitHub | user | sebelum submission |
+| Izin push commit ke GitHub — **SELESAI** | user | remote `main` = `62aaea2` |
 
 Dua item yang sebelumnya dicatat di sini — tanda tangan readiness report dan
 persetujuan keputusan — sudah masuk ke dalam lima item di atas supaya tidak
