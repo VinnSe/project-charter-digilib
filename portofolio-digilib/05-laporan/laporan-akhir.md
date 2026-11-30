@@ -25,7 +25,8 @@ Keputusan akhir: **No-Go untuk rilis penuh → Conditional Go** untuk rilis
 terbatas. Kelima syarat Conditional Go terpenuhi: defect tertutup, pass rate
 minimal 95%, rollback diuji, UAT diterima, dan pelatihan tercatat. Rilis terbatas
 dilaksanakan lewat pilot + mini paralel, bukan rilis produksi penuh. Tanda tangan
-item 2–3 sudah lengkap; item 4–5 tersisa dosen dan tidak diklaim sudah ada.
+item 1–3 lengkap; item 4–5 baru bertanda tangan Kelvin untuk perannya, TTD dosen
+pembimbing masih menyusul dan tidak diklaim sudah ada.
 
 Risiko residual yang masih terbuka: belum ada data produksi untuk mengukur
 availability; code coverage tidak diukur karena Xdebug/PCOV tidak terpasang;
@@ -91,7 +92,8 @@ Go-live checklist: 10 dari 10 item selesai.
 | 9  | Konversi data master terverifikasi       | Selesai | `03-evidence/data-conversion-verification.log` |
 | 10 | Pelatihan admin dan anggota              | Selesai | `05-laporan/daftar-hadir-pelatihan.md`         |
 
-Catatan: 5 dari 5 tanda tangan terpasang.
+Catatan: tanda tangan item 1–3 lengkap; item 4–5 menunggu TTD dosen pembimbing
+dan tidak diklaim sudah ada.
 
 Rollback: backup `digilib_v2` dibuat (13.486 byte), database uji dibuat dari
 backup, gangguan disimulasikan dengan mengubah `BK-002 stock` menjadi 99, lalu
