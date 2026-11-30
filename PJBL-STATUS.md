@@ -123,27 +123,40 @@ Objek DIGILIB sudah disetujui dosen; pembagian peran dan format `Co-authored-by`
 Yang masih bisa dikerjakan agent: konversi laporan ke PDF. Push sudah selesai.
 Uji rollback dan verifikasi konversi data sudah selesai.
 
-## Rencana sesi berikutnya
+## Sesi berikutnya / administrasi akhir
 
-1. P14 — selesai; laporan akhir + evidence index sudah dibuat
-2. P15 — pola sama: jelaskan → konfirmasi → kerjakan
-3. Lampirkan tanda tangan item 2–5 sebelum submission akhir
+1. P14 — selesai; laporan akhir + evidence index sudah dibuat dan dirapikan dalam Word
+2. P15 — selesai; skrip demo, presentasi, peer assessment, refleksi Gibbs
+3. Lampirkan TTD dosen pada readiness report dan persetujuan keputusan
+4. Rekam video demo, lalu unggah video + portofolio + refleksi ke LMS
 
-Pengingat penting: 5 dari 9 item (UAT, daftar hadir, tanda tangan peer review,
-tanda tangan readiness report, persetujuan keputusan/strategi) sebaiknya beres
-**sebelum P14 dikunci**. Saya akan mengingatkannya tepat sebelum P14.
+Lima item sebelum P14 sudah beres: UAT 5/5, daftar hadir 5/5, peer review 5/5,
+TTD Kelvin di readiness, dan TTD Kelvin di persetujuan. Yang tersisa hanya TTD
+dosen pada dua form terakhir.
 
 ## Berikutnya
 
 P14 — **SELESAI**. Laporan akhir terintegrasi ada di
 `05-laporan/laporan-akhir.md` dan evidence index di
-`05-laporan/evidence-index.md` (78 entri). Versi Word editable keduanya ada di
-`05-laporan/laporan-akhir.docx` dan `05-laporan/evidence-index.docx` (isi sama,
-tinggal disesuaikan ke format kampus). Isi 7 bagian sesuai PDF: ringkasan eksekutif,
-test summary, implementation, quality evaluation, rekomendasi, lessons learned
-(Start–Stop–Continue), dan lampiran. Angka diambil dari bukti yang terindeks,
-bukan dari ingatan. Tanda tangan item 4–5 masih menyusul dan tidak diklaim
-sudah ada.
+`05-laporan/evidence-index.md` (82 entri). Keduanya punya sibling `.docx` yang
+sudah dirapikan user: tabel dibersihkan, daftar isi ditambahkan, status RAG
+memakai warna, dan catatan tanda tangan diperbaiki agar tidak mengklaim 5 dari 5.
+Isi 7 bagian sesuai PDF: ringkasan eksekutif, test summary, implementation,
+quality evaluation, rekomendasi, lessons learned (Start–Stop–Continue), dan
+lampiran. Angka diambil dari bukti yang terindeks, bukan dari ingatan.
+
+## P15 — selesai sebagai artefak
+
+- `07-refleksi/peer-assessment.md` — rubrik 4 kriteria, skala 1–5, 20 baris
+  (5 penilai × 4 rekan). Nilai, komentar, dan verifikasi sengaja kosong.
+- `07-refleksi/refleksi-gibbs.md` — enam tahap Gibbs dari bukti P9–P14; bagian
+  Feelings dan tanda tangan diisi anggota.
+- `07-refleksi/skrip-demo.md` — 7 langkah, 4 menit, memakai `v2-fixes` port 8002;
+  normal, negatif (admin 403), dan pemulihan (duplikasi ditolak).
+- `05-laporan/presentasi-p15.pptx` — 10 slide, alokasi 1+2+3+3+4+2 = 15 menit
+  sesuai PDF bagian 6, ditambah tanya jawab 5 menit.
+- Screenshot cadangan sudah ada di `03-evidence/P13-screenshots/`. Video demo
+  belum direkam dan TTD dosen masih menyusul — keduanya tidak diklaim selesai.
 
 ## Perintah berguna
 

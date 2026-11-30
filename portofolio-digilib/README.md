@@ -74,6 +74,10 @@ root repository.
 
 ## Status singkat
 
-P9–P13 selesai sebagai artefak. P13 membuktikan 3 defect Major dari v1 tertutup
-di v2 (pass rate 61,5% → 100%). P14 dan P15 belum dikerjakan. Tanda tangan UAT,
-peer review, dan readiness report sengaja dikosongkan sampai diisi orang sungguhan.
+P9–P15 selesai sebagai artefak. P13 membuktikan 3 defect Major dari v1 tertutup
+di v2 (pass rate 61,5% → 100%). P14 menghasilkan laporan akhir dan evidence index;
+P15 menghasilkan skrip demo, presentasi 15 menit, peer assessment (nilai sengaja
+dikosongkan), dan refleksi Gibbs (bagian Feelings diisi anggota). Tanda tangan UAT,
+peer review, dan daftar hadir sudah lengkap; TTD dosen di readiness dan persetujuan
+masih menyusul. Video demo belum direkam. Laporan akhir dan evidence index juga
+tersedia dalam `.docx` yang sudah dirapikan.
