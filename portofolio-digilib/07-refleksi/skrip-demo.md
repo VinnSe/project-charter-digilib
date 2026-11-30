@@ -22,7 +22,8 @@ pemulihan dari gangguan (PDF bagian 6; slide 8 dan 9).
 - [ ] Akun `student@gmail.com` dan `admin@gmail.com` bisa login.
 - [ ] `BK-001` tersedia; stok habis tidak dipakai pada alur normal.
 - [ ] Delapan screenshot cadangan ada di `03-evidence/P13-screenshots/`.
-- [ ] Video demo **belum direkam**; pakai screenshot bila terjadi gangguan.
+- [x] Video demo sudah direkam: `03-evidence/video-demo-p15.mp4` (2:00,8);
+  pakai screenshot bila video gagal diputar.
 - [ ] Jangan debug di depan audiens. Ulangi dari screenshot cadangan.
 
 ## Langkah demo (total 4 menit)
@@ -49,6 +50,7 @@ Screenshot cadangan tambahan: `E-RT-01B-v2.png` untuk penolakan anggota di
 
 ## Status
 
-Skrip dan screenshot cadangan sudah lengkap. **Video demo belum direkam** dan
-harus dibuat kelompok sebelum unggah LMS (slide 24). Tidak ada klaim video di
-dokumen ini.
+Skrip dan screenshot cadangan sudah lengkap. Video demo sudah direkam di
+`03-evidence/video-demo-p15.mp4` (2:00,8, build `v2-fixes`) beserta metadata dan
+SHA-256 di `03-evidence/video-demo-p15.md`. Tidak ada klaim bahwa video
+sudah diunggah ke LMS; unggah masih menjadi tugas kelompok.

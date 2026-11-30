@@ -78,5 +78,6 @@ P9–P15 selesai sebagai artefak. P13 membuktikan 3 defect Major dari v1 tertutu
 di v2 (pass rate 61,5% → 100%). P14 menghasilkan laporan akhir dan evidence index;
 P15 menghasilkan skrip demo, presentasi 15 menit, peer assessment (20 penilaian dari 5 penilai, rata-rata dihitung), dan refleksi Gibbs (bagian Feelings diisi anggota). Tanda tangan UAT,
 peer review, dan daftar hadir sudah lengkap; TTD dosen di readiness dan persetujuan
-masih menyusul. Video demo belum direkam. Laporan akhir dan evidence index juga
+masih menyusul. Video demo sudah direkam di `03-evidence/video-demo-p15.mp4`
+(2:00,8, `v2-fixes`). Laporan akhir dan evidence index juga
 tersedia dalam `.docx` yang sudah dirapikan.

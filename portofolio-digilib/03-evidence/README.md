@@ -29,3 +29,14 @@ bukti adalah `v1-baseline` dengan commit `6e30775`.
 
 Kedua folder P13 memakai perintah, filter test, dan environment yang identik.
 Label build dan commit ditulis oleh shell saat eksekusi, bukan disisipkan manual.
+
+## P15 (video demo)
+
+| File | Isi |
+|---|---|
+| `video-demo-p15.mp4` | rekaman 7 langkah skrip demo pada `v2-fixes` / `7819145`, 2:00,8, 1280×720 |
+| `video-demo-p15.md` | metadata build, kronologi, SHA-256, dan verifikasi state database |
+
+Video direkam dari aplikasi yang berjalan di port 8002, bukan dari PHPUnit
+in-memory. Narasinya adalah TTS sintetis; caption dan label build ditanam di
+frame. Video ini melengkapi screenshot P13, bukan menggantikan bukti JSON.

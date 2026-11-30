@@ -54,7 +54,9 @@ Kurang atau belum:
   adalah requirement coverage dan diberi label eksplisit.
 - Tanda tangan dosen pada readiness report dan persetujuan keputusan masih
   menyusul; tidak diklaim sudah ada.
-- Video demo belum direkam; cadangan yang tersedia adalah delapan screenshot P13.
+- Video demo sudah direkam di `03-evidence/video-demo-p15.mp4` (2:00,8,
+  `v2-fixes`, metadata di `video-demo-p15.md`); delapan screenshot P13 tetap
+  dipakai sebagai cadangan.
 
 ## 4. Analysis — mengapa
 
@@ -94,7 +96,8 @@ R-5 "terbuka" dipertahankan sebagai catatan historis, bukan dihapus.
 
 ## Penutup
 
-Refleksi ini berbasis bukti eksekusi nyata. Bagian yang belum ada — tanda
-tangan/kesepakatan tim, TTD dosen, dan video demo — sengaja dibiarkan kosong
-sampai diisi orang yang bertanggung jawab. Setelah tanda tangan tim terpasang,
-ubah status di atas menjadi final sebelum unggah LMS.
+Refleksi ini berbasis bukti eksekusi nyata. Bagian yang masih belum ada —
+tanda tangan/kesepakatan tim dan TTD dosen — sengaja dibiarkan kosong sampai
+diisi orang yang bertanggung jawab. Video demo sudah direkam dan tidak termasuk
+bagian yang ditunda. Setelah tanda tangan tim terpasang, ubah status di atas
+menjadi final sebelum unggah LMS.

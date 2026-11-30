@@ -130,7 +130,8 @@ Uji rollback dan verifikasi konversi data sudah selesai.
 1. P14 — selesai; laporan akhir + evidence index sudah dibuat dan dirapikan dalam Word
 2. P15 — selesai; skrip demo, presentasi, peer assessment, refleksi Gibbs
 3. Lampirkan TTD dosen pada readiness report dan persetujuan keputusan
-4. Rekam video demo, lalu unggah video + portofolio + refleksi ke LMS
+4. Video demo sudah direkam (`03-evidence/video-demo-p15.mp4`, 2:00,8);
+   unggah video + portofolio + refleksi ke LMS
 
 Lima item sebelum P14 sudah beres: UAT 5/5, daftar hadir 5/5, peer review 5/5,
 TTD Kelvin di readiness, dan TTD Kelvin di persetujuan. Yang tersisa hanya TTD
@@ -176,7 +177,9 @@ Koreksi arti catatan tanda tangan pelatihan: `8df6669`.
 - `05-laporan/presentasi-p15.pptx` — 10 slide, alokasi 1+2+3+3+4+2 = 15 menit
   sesuai PDF bagian 6, ditambah tanya jawab 5 menit.
 - Screenshot cadangan sudah ada di `03-evidence/P13-screenshots/`. Video demo
-  belum direkam dan TTD dosen masih menyusul — keduanya tidak diklaim selesai.
+  sudah direkam di `03-evidence/video-demo-p15.mp4` (2:00,8, `v2-fixes`,
+  SHA-256 di `video-demo-p15.md`); TTD dosen masih menyusul. Video tidak
+  diklaim sudah diunggah ke LMS.
 
 ## Perintah berguna
 

@@ -9,6 +9,7 @@ Folder ini berisi luaran P15:
 - `refleksi-gibbs.md` — refleksi tim enam tahap dari bukti P9–P14; bagian
   Feelings sudah diisi dari diktean anggota, tanda tangan tim masih menunggu.
 - `skrip-demo.md` — tujuh langkah demo 4 menit pada `v2-fixes`, lengkap dengan
-  skenario normal, negatif, pemulihan, dan screenshot cadangan. Video belum direkam.
+  skenario normal, negatif, pemulihan, screenshot cadangan, dan video demo
+  (`../03-evidence/video-demo-p15.mp4`, 2:00,8 pada `v2-fixes`).
 
 Presentasi ada di `../05-laporan/presentasi-p15.pptx`.
