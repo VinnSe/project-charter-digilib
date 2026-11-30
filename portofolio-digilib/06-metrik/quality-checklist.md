@@ -41,3 +41,10 @@ Isi jawaban diambil dari bukti P9, bukan dari perkiraan.
 Dari 8 butir checklist: 3 Ya, 4 Tidak, 1 belum terukur. Dari 6 indikator: 2 memenuhi, 3 tidak memenuhi, 1 belum terukur.
 
 Ketidakmemenuhan berpusat pada pembatasan role dan penyelesaian transaksi — dua area yang sudah diperbaiki di `v2-fixes`. Pembuktiannya akan dilakukan pada P13 dengan test yang sama. UAT sengaja dibiarkan kosong sampai benar-benar diisi dan ditandatangani anggota/pemilik.
+
+## Catatan pembaruan
+
+Baris 8 dan angka ringkasan di atas adalah snapshot P10 pada saat UAT belum
+diisi. Status terkini: `02-test-case/uat-form.md` sudah 5 dari 5 Ya dengan
+keputusan Diterima dan tanda tangan Kelvin sebagai pemilik aplikasi (simulasi).
+Angka lama tidak diubah supaya jejak perubahan P10 → UAT tetap terlihat.

@@ -36,7 +36,8 @@ DEF-03 status/session (INT-05). Bukti di `portofolio-digilib/03-evidence/`.
 
 Commit `2c3d97c`. File `portofolio-digilib/06-metrik/quality-checklist.md`.
 ISO/IEC 25010 edisi 2011: 5 product quality + 1 quality in use.
-6 indikator: 2 memenuhi, 3 tidak, 1 belum terukur (UAT draft).
+6 indikator: 2 memenuhi, 3 tidak, 1 belum terukur — snapshot P10 saat UAT masih
+draft; status UAT terkini 5 dari 5 ada di `02-test-case/uat-form.md`.
 Checklist 8 butir: 3 Ya, 4 Tidak, 1 belum terukur.
 
 ## P11 — selesai
