@@ -161,8 +161,9 @@ Koreksi arti catatan tanda tangan pelatihan: `8df6669`.
 - `07-refleksi/peer-assessment/` — satu lembar per penilai (`kelvin.md`,
   `dafit.md`, `fathan.md`, `ade.md`, `aovar.md`), masing-masing 4 baris untuk
   rekan. Total 20 penilaian, tidak ada self-rating. Skor yang dipakai hanya
-  1, 3, atau 5. Nilai, komentar, dan verifikasi sengaja kosong supaya diisi
-  anggota sendiri.
+  1, 3, atau 5. Nilai, komentar, dan verifikasi diisi sendiri oleh penilai.
+  Lembar Kelvin sudah lengkap 4 dari 4 (rata-rata 2,5; 2,5; 3,0; 2,5);
+  lembar Dafit, Fathan, Ade, dan Aovar masih kosong.
 - `07-refleksi/refleksi-gibbs.md` — enam tahap Gibbs dari bukti P9–P14; bagian
   Feelings dan tanda tangan diisi anggota.
 - `07-refleksi/skrip-demo.md` — 7 langkah, 4 menit, memakai `v2-fixes` port 8002;
