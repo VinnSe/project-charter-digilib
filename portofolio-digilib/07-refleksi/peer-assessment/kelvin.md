@@ -15,12 +15,12 @@ punya komentar tertulis dan bukti verifikasi. Aturan lengkap ada di
 
 ## Lembar Kelvin Septio
 
-| Anggota dinilai         | Kontribusi | Ketepatan waktu | Kualitas hasil | Komunikasi | Rata-rata | Komentar tertulis | Bukti verifikasi |
-|-------------------------|------------|-----------------|----------------|------------|-----------|-------------------|------------------|
-| Kelvin Septio           | -- --------| -- -------------|------------ -- |-------- -- |------- -- | ----------------- |-------------- -- |
-| M. Dafit Irwansyah      | -- --------| -- -------------|------------ -- |-------- -- |------- -- | ----------------- |-------------- -- |
-| Fathan Al Mu'thi Arsyad | -- --------| -- -------------|------------ -- |-------- -- |------- -- | ----------------- |-------------- -- |
-| M. Aovar Ahdan          | -- --------| -- -------------|------------ -- |-------- -- |------- -- | ----------------- |-------------- -- |
+| Anggota dinilai | Kontribusi | Ketepatan waktu | Kualitas hasil | Komunikasi | Rata-rata | Komentar tertulis | Bukti verifikasi |
+|---|---|---|---|---|---|---|---|
+| M. Dafit Irwansyah | 5 | 3 | 5 | 3 | 4,0 | Menulis 5 test INT dan writer bukti otomatis sehingga test yang gagal tetap menghasilkan JSON. Ketepatan dan komunikasi 3 (cukup) sesuai penilaian Kelvin. | `03-evidence/E-INT-02.json`, commit `ddb9c1c` (Co-authored-by: Dafit) |
+| Fathan Al Mu'thi Arsyad | -- | -- | -- | -- | -- | -- | -- |
+| Ade Henry Febrian | -- | -- | -- | -- | -- | -- | -- |
+| M. Aovar Ahdan | -- | -- | -- | -- | -- | -- | -- |
 
 Rata-rata = (Kontribusi + Ketepatan + Kualitas + Komunikasi) ÷ 4, dihitung
 setelah keempat nilai terisi. Status: **belum diisi**.

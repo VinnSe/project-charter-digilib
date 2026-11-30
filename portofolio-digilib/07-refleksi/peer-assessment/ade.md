@@ -15,12 +15,12 @@ punya komentar tertulis dan bukti verifikasi. Aturan lengkap ada di
 
 ## Lembar Ade Henry Febrian
 
-| Anggota dinilai         | Kontribusi | Ketepatan waktu | Kualitas hasil | Komunikasi | Rata-rata | Komentar tertulis | Bukti verifikasi |
-|-------------------------|------------|-----------------|----------------|------------|-----------|-------------------|------------------|
-| Kelvin Septio           | -- --------| -- -------------|------------ -- |-------- -- |------- -- | ----------------- |-------------- -- |
-| M. Dafit Irwansyah      | -- --------| -- -------------|------------ -- |-------- -- |------- -- | ----------------- |-------------- -- |
-| Fathan Al Mu'thi Arsyad | -- --------| -- -------------|------------ -- |-------- -- |------- -- | ----------------- |-------------- -- |
-| M. Aovar Ahdan          | -- --------| -- -------------|------------ -- |-------- -- |------- -- | ----------------- |-------------- -- |
+| Anggota dinilai | Kontribusi | Ketepatan waktu | Kualitas hasil | Komunikasi | Rata-rata | Komentar tertulis | Bukti verifikasi |
+|---|---|---|---|---|---|---|---|
+| Kelvin Septio | -- | -- | -- | -- | -- | -- | -- |
+| M. Dafit Irwansyah | -- | -- | -- | -- | -- | -- | -- |
+| Fathan Al Mu'thi Arsyad | -- | -- | -- | -- | -- | -- | -- |
+| M. Aovar Ahdan | -- | -- | -- | -- | -- | -- | -- |
 
 Rata-rata = (Kontribusi + Ketepatan + Kualitas + Komunikasi) ÷ 4, dihitung
 setelah keempat nilai terisi. Status: **belum diisi**.
