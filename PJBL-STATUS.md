@@ -9,7 +9,9 @@ Diperbarui: 30 Nov 2026.
 - 5 modul: autentikasi/role, katalog buku & kategori, peminjaman, keranjang, laporan
 - Objek sudah disetujui dosen
 - Tag: `v1-baseline` = `6e30775`, `v2-fixes` = `7819145` (sudah di-push)
-- HEAD kerja: `62aaea2`; remote `main` sinkron di `62aaea2`; tag sudah di-push
+- HEAD kerja saat status ini ditulis: `091db1d` (commit bookkeeping status ini
+  menyusul; untuk HEAD terkini jalankan `git rev-parse --short HEAD`). Remote `main`
+  sinkron setelah status ini di-push; tag sudah di-push
 - Worktree regression: `D:/digilib-pjbl-v1` (`6e30775`) dan `D:/digilib-pjbl-v2` (`7819145`)
 
 ## Keputusan kelompok
