@@ -133,7 +133,8 @@ Push sudah selesai. Uji rollback dan verifikasi konversi data sudah selesai.
 2. P15 — selesai; skrip demo, presentasi, peer assessment, refleksi Gibbs
 3. Lampirkan TTD dosen pada readiness report dan persetujuan keputusan
 4. Video demo sudah direkam (`03-evidence/video-demo-p15.mp4`, 2:00,8);
-   unggah video + portofolio + refleksi ke LMS
+   unggah video + portofolio + refleksi ke LMS. Checklist file, hash, dan langkah
+   submit ada di `PANDUAN-UPLOAD-LMS.md` (root repository).
 
 Lima item sebelum P14 sudah beres: UAT 5/5, daftar hadir 5/5, peer review 5/5,
 TTD Kelvin di readiness, dan TTD Kelvin di persetujuan. Yang tersisa hanya TTD
